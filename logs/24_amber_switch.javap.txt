@@ -1,0 +1,160 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/24_amber_switch/Slide24Demo.class
+  Last modified 30 лист. 2026 р.; size 946 bytes
+  SHA-256 checksum 1a731077b6ea75ba03e955b2e9010a3bacdb9eff45ecc36f024d238399971be3
+  Compiled from "Slide24Demo.java"
+public class Slide24Demo
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #39                         // Slide24Demo
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = String             #8             // enrolled
+   #8 = Utf8               enrolled
+   #9 = Methodref          #10.#11        // java/lang/String.hashCode:()I
+  #10 = Class              #12            // java/lang/String
+  #11 = NameAndType        #13:#14        // hashCode:()I
+  #12 = Utf8               java/lang/String
+  #13 = Utf8               hashCode
+  #14 = Utf8               ()I
+  #15 = Methodref          #10.#16        // java/lang/String.equals:(Ljava/lang/Object;)Z
+  #16 = NameAndType        #17:#18        // equals:(Ljava/lang/Object;)Z
+  #17 = Utf8               equals
+  #18 = Utf8               (Ljava/lang/Object;)Z
+  #19 = String             #20            // graduated
+  #20 = Utf8               graduated
+  #21 = String             #22            // Студент записаний
+  #22 = Utf8               Студент записаний
+  #23 = String             #24            // Студент випустився
+  #24 = Utf8               Студент випустився
+  #25 = String             #26            // Невідомий статус студента
+  #26 = Utf8               Невідомий статус студента
+  #27 = Fieldref           #28.#29        // java/lang/System.out:Ljava/io/PrintStream;
+  #28 = Class              #30            // java/lang/System
+  #29 = NameAndType        #31:#32        // out:Ljava/io/PrintStream;
+  #30 = Utf8               java/lang/System
+  #31 = Utf8               out
+  #32 = Utf8               Ljava/io/PrintStream;
+  #33 = Methodref          #34.#35        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #34 = Class              #36            // java/io/PrintStream
+  #35 = NameAndType        #37:#38        // println:(Ljava/lang/String;)V
+  #36 = Utf8               java/io/PrintStream
+  #37 = Utf8               println
+  #38 = Utf8               (Ljava/lang/String;)V
+  #39 = Class              #40            // Slide24Demo
+  #40 = Utf8               Slide24Demo
+  #41 = Utf8               Code
+  #42 = Utf8               LineNumberTable
+  #43 = Utf8               main
+  #44 = Utf8               ([Ljava/lang/String;)V
+  #45 = Utf8               StackMapTable
+  #46 = Class              #47            // "[Ljava/lang/String;"
+  #47 = Utf8               [Ljava/lang/String;
+  #48 = Utf8               Exceptions
+  #49 = Class              #50            // java/lang/Throwable
+  #50 = Utf8               java/lang/Throwable
+  #51 = Utf8               SourceFile
+  #52 = Utf8               Slide24Demo.java
+{
+  public Slide24Demo();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 3: 0
+
+  public static void main(java.lang.String[]) throws java.lang.Throwable;
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=5, args_size=1
+         0: aload_0
+         1: arraylength
+         2: ifle          11
+         5: aload_0
+         6: iconst_0
+         7: aaload
+         8: goto          13
+        11: ldc           #7                  // String enrolled
+        13: astore_1
+        14: aload_1
+        15: astore_3
+        16: iconst_m1
+        17: istore        4
+        19: aload_3
+        20: invokevirtual #9                  // Method java/lang/String.hashCode:()I
+        23: lookupswitch  { // 2
+             -1504818055: 63
+              2140900293: 48
+                 default: 75
+            }
+        48: aload_3
+        49: ldc           #7                  // String enrolled
+        51: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        54: ifeq          75
+        57: iconst_0
+        58: istore        4
+        60: goto          75
+        63: aload_3
+        64: ldc           #19                 // String graduated
+        66: invokevirtual #15                 // Method java/lang/String.equals:(Ljava/lang/Object;)Z
+        69: ifeq          75
+        72: iconst_1
+        73: istore        4
+        75: iload         4
+        77: lookupswitch  { // 2
+                       0: 104
+                       1: 109
+                 default: 114
+            }
+       104: ldc           #21                 // String Студент записаний
+       106: goto          116
+       109: ldc           #23                 // String Студент випустився
+       111: goto          116
+       114: ldc           #25                 // String Невідомий статус студента
+       116: astore_2
+       117: getstatic     #27                 // Field java/lang/System.out:Ljava/io/PrintStream;
+       120: aload_2
+       121: invokevirtual #33                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+       124: return
+      LineNumberTable:
+        line 6: 0
+        line 7: 14
+        line 8: 104
+        line 9: 109
+        line 10: 114
+        line 7: 116
+        line 12: 117
+        line 13: 124
+      StackMapTable: number_of_entries = 9
+        frame_type = 11 /* same */
+        frame_type = 65 /* same_locals_1_stack_item */
+          stack = [ class java/lang/String ]
+        frame_type = 255 /* full_frame */
+          offset_delta = 34
+          locals = [ class "[Ljava/lang/String;", class java/lang/String, top, class java/lang/String, int ]
+          stack = []
+        frame_type = 14 /* same */
+        frame_type = 11 /* same */
+        frame_type = 28 /* same */
+        frame_type = 4 /* same */
+        frame_type = 4 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 1
+          locals = [ class "[Ljava/lang/String;", class java/lang/String ]
+          stack = [ class java/lang/String ]
+    Exceptions:
+      throws java.lang.Throwable
+}
+SourceFile: "Slide24Demo.java"

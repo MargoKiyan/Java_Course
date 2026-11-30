@@ -1,0 +1,151 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/12_descriptor/DescriptorDemo.class
+  Last modified 30 лист. 2026 р.; size 1218 bytes
+  SHA-256 checksum a795f3754d4e395e86c8d95a10da735a4a6ecbc35b1e4c6f152926de9b28c416
+  Compiled from "DescriptorDemo.java"
+public class DescriptorDemo
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #23                         // DescriptorDemo
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 3, attributes: 2
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = String             #8             // University Information
+   #8 = Utf8               University Information
+   #9 = Class              #10            // java/lang/String
+  #10 = Utf8               java/lang/String
+  #11 = Methodref          #12.#13        // java/lang/invoke/MethodType.methodType:(Ljava/lang/Class;)Ljava/lang/invoke/MethodType;
+  #12 = Class              #14            // java/lang/invoke/MethodType
+  #13 = NameAndType        #15:#16        // methodType:(Ljava/lang/Class;)Ljava/lang/invoke/MethodType;
+  #14 = Utf8               java/lang/invoke/MethodType
+  #15 = Utf8               methodType
+  #16 = Utf8               (Ljava/lang/Class;)Ljava/lang/invoke/MethodType;
+  #17 = Methodref          #18.#19        // java/lang/invoke/MethodHandles.lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+  #18 = Class              #20            // java/lang/invoke/MethodHandles
+  #19 = NameAndType        #21:#22        // lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+  #20 = Utf8               java/lang/invoke/MethodHandles
+  #21 = Utf8               lookup
+  #22 = Utf8               ()Ljava/lang/invoke/MethodHandles$Lookup;
+  #23 = Class              #24            // DescriptorDemo
+  #24 = Utf8               DescriptorDemo
+  #25 = String             #26            // getInfo
+  #26 = Utf8               getInfo
+  #27 = Methodref          #28.#29        // java/lang/invoke/MethodHandles$Lookup.findVirtual:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+  #28 = Class              #30            // java/lang/invoke/MethodHandles$Lookup
+  #29 = NameAndType        #31:#32        // findVirtual:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+  #30 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #31 = Utf8               findVirtual
+  #32 = Utf8               (Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+  #33 = Methodref          #23.#3         // DescriptorDemo."<init>":()V
+  #34 = Methodref          #35.#36        // java/lang/invoke/MethodHandle.invokeExact:(LDescriptorDemo;)Ljava/lang/String;
+  #35 = Class              #37            // java/lang/invoke/MethodHandle
+  #36 = NameAndType        #38:#39        // invokeExact:(LDescriptorDemo;)Ljava/lang/String;
+  #37 = Utf8               java/lang/invoke/MethodHandle
+  #38 = Utf8               invokeExact
+  #39 = Utf8               (LDescriptorDemo;)Ljava/lang/String;
+  #40 = Fieldref           #41.#42        // java/lang/System.out:Ljava/io/PrintStream;
+  #41 = Class              #43            // java/lang/System
+  #42 = NameAndType        #44:#45        // out:Ljava/io/PrintStream;
+  #43 = Utf8               java/lang/System
+  #44 = Utf8               out
+  #45 = Utf8               Ljava/io/PrintStream;
+  #46 = Methodref          #47.#48        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #47 = Class              #49            // java/io/PrintStream
+  #48 = NameAndType        #50:#51        // println:(Ljava/lang/String;)V
+  #49 = Utf8               java/io/PrintStream
+  #50 = Utf8               println
+  #51 = Utf8               (Ljava/lang/String;)V
+  #52 = Class              #53            // java/lang/Throwable
+  #53 = Utf8               java/lang/Throwable
+  #54 = Methodref          #52.#55        // java/lang/Throwable.printStackTrace:()V
+  #55 = NameAndType        #56:#6         // printStackTrace:()V
+  #56 = Utf8               printStackTrace
+  #57 = Utf8               Code
+  #58 = Utf8               LineNumberTable
+  #59 = Utf8               ()Ljava/lang/String;
+  #60 = Utf8               main
+  #61 = Utf8               ([Ljava/lang/String;)V
+  #62 = Utf8               StackMapTable
+  #63 = Utf8               SourceFile
+  #64 = Utf8               DescriptorDemo.java
+  #65 = Utf8               InnerClasses
+  #66 = Utf8               Lookup
+{
+  public DescriptorDemo();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 5: 0
+
+  public java.lang.String getInfo();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: ldc           #7                  // String University Information
+         2: areturn
+      LineNumberTable:
+        line 7: 0
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=5, args_size=1
+         0: ldc           #9                  // class java/lang/String
+         2: invokestatic  #11                 // Method java/lang/invoke/MethodType.methodType:(Ljava/lang/Class;)Ljava/lang/invoke/MethodType;
+         5: astore_1
+         6: invokestatic  #17                 // Method java/lang/invoke/MethodHandles.lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+         9: ldc           #23                 // class DescriptorDemo
+        11: ldc           #25                 // String getInfo
+        13: aload_1
+        14: invokevirtual #27                 // Method java/lang/invoke/MethodHandles$Lookup.findVirtual:(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/MethodHandle;
+        17: astore_2
+        18: new           #23                 // class DescriptorDemo
+        21: dup
+        22: invokespecial #33                 // Method "<init>":()V
+        25: astore_3
+        26: aload_2
+        27: aload_3
+        28: invokevirtual #34                 // Method java/lang/invoke/MethodHandle.invokeExact:(LDescriptorDemo;)Ljava/lang/String;
+        31: astore        4
+        33: getstatic     #40                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        36: aload         4
+        38: invokevirtual #46                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        41: goto          49
+        44: astore_1
+        45: aload_1
+        46: invokevirtual #54                 // Method java/lang/Throwable.printStackTrace:()V
+        49: return
+      Exception table:
+         from    to  target type
+             0    41    44   Class java/lang/Throwable
+      LineNumberTable:
+        line 12: 0
+        line 13: 6
+        line 15: 18
+        line 16: 26
+        line 17: 33
+        line 20: 41
+        line 18: 44
+        line 19: 45
+        line 21: 49
+      StackMapTable: number_of_entries = 2
+        frame_type = 108 /* same_locals_1_stack_item */
+          stack = [ class java/lang/Throwable ]
+        frame_type = 4 /* same */
+}
+SourceFile: "DescriptorDemo.java"
+InnerClasses:
+  public static final #66= #28 of #18;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles
