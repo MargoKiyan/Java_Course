@@ -4,8 +4,8 @@ Java Course. **Студентка: Киян М., ПД-31.**
 
 ## Перелік прикладів
 
-| Слайд | Приклад | Клас для запуску | Статус |
-|---|---|---|---|
+| Слайд | Приклад | Клас для запуску |
+|---|---|---|
 | 3 | [virtual_methods](src/listings/03_virtual_methods.txt) | `UniversityEvent` |
 | 4 | [vtable_klass](src/listings/04_vtable_klass.txt) | `University` |
 | 5 | [interface_methods](src/listings/05_interface_methods.txt) | `UniversityConference` |
