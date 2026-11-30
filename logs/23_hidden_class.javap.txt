@@ -1,0 +1,172 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/23_hidden_class/Slide23Demo.class
+  Last modified 30 лист. 2026 р.; size 1192 bytes
+  SHA-256 checksum 77d748b0f26d4fea7671dbfbcfceeefe5909a7b9b25d8dab8023d5c1980da9f7
+  Compiled from "Slide23Demo.java"
+public class Slide23Demo
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #59                         // Slide23Demo
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 2
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = String             #8             // StudentClass.class
+   #8 = Utf8               StudentClass.class
+   #9 = Class              #10            // java/lang/String
+  #10 = Utf8               java/lang/String
+  #11 = InterfaceMethodref #12.#13        // java/nio/file/Path.of:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+  #12 = Class              #14            // java/nio/file/Path
+  #13 = NameAndType        #15:#16        // of:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+  #14 = Utf8               java/nio/file/Path
+  #15 = Utf8               of
+  #16 = Utf8               (Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+  #17 = Methodref          #18.#19        // java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+  #18 = Class              #20            // java/nio/file/Files
+  #19 = NameAndType        #21:#22        // readAllBytes:(Ljava/nio/file/Path;)[B
+  #20 = Utf8               java/nio/file/Files
+  #21 = Utf8               readAllBytes
+  #22 = Utf8               (Ljava/nio/file/Path;)[B
+  #23 = Methodref          #24.#25        // java/lang/invoke/MethodHandles.lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+  #24 = Class              #26            // java/lang/invoke/MethodHandles
+  #25 = NameAndType        #27:#28        // lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+  #26 = Utf8               java/lang/invoke/MethodHandles
+  #27 = Utf8               lookup
+  #28 = Utf8               ()Ljava/lang/invoke/MethodHandles$Lookup;
+  #29 = Class              #30            // java/lang/invoke/MethodHandles$Lookup$ClassOption
+  #30 = Utf8               java/lang/invoke/MethodHandles$Lookup$ClassOption
+  #31 = Methodref          #32.#33        // java/lang/invoke/MethodHandles$Lookup.defineHiddenClass:([BZ[Ljava/lang/invoke/MethodHandles$Lookup$ClassOption;)Ljava/lang/invoke/MethodHandles$Lookup;
+  #32 = Class              #34            // java/lang/invoke/MethodHandles$Lookup
+  #33 = NameAndType        #35:#36        // defineHiddenClass:([BZ[Ljava/lang/invoke/MethodHandles$Lookup$ClassOption;)Ljava/lang/invoke/MethodHandles$Lookup;
+  #34 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #35 = Utf8               defineHiddenClass
+  #36 = Utf8               ([BZ[Ljava/lang/invoke/MethodHandles$Lookup$ClassOption;)Ljava/lang/invoke/MethodHandles$Lookup;
+  #37 = Fieldref           #38.#39        // java/lang/System.out:Ljava/io/PrintStream;
+  #38 = Class              #40            // java/lang/System
+  #39 = NameAndType        #41:#42        // out:Ljava/io/PrintStream;
+  #40 = Utf8               java/lang/System
+  #41 = Utf8               out
+  #42 = Utf8               Ljava/io/PrintStream;
+  #43 = Methodref          #32.#44        // java/lang/invoke/MethodHandles$Lookup.lookupClass:()Ljava/lang/Class;
+  #44 = NameAndType        #45:#46        // lookupClass:()Ljava/lang/Class;
+  #45 = Utf8               lookupClass
+  #46 = Utf8               ()Ljava/lang/Class;
+  #47 = Methodref          #48.#49        // java/lang/Class.isHidden:()Z
+  #48 = Class              #50            // java/lang/Class
+  #49 = NameAndType        #51:#52        // isHidden:()Z
+  #50 = Utf8               java/lang/Class
+  #51 = Utf8               isHidden
+  #52 = Utf8               ()Z
+  #53 = Methodref          #54.#55        // java/io/PrintStream.println:(Z)V
+  #54 = Class              #56            // java/io/PrintStream
+  #55 = NameAndType        #57:#58        // println:(Z)V
+  #56 = Utf8               java/io/PrintStream
+  #57 = Utf8               println
+  #58 = Utf8               (Z)V
+  #59 = Class              #60            // Slide23Demo
+  #60 = Utf8               Slide23Demo
+  #61 = Utf8               Code
+  #62 = Utf8               LineNumberTable
+  #63 = Utf8               main
+  #64 = Utf8               ([Ljava/lang/String;)V
+  #65 = Utf8               Exceptions
+  #66 = Class              #67            // java/lang/Throwable
+  #67 = Utf8               java/lang/Throwable
+  #68 = Utf8               SourceFile
+  #69 = Utf8               Slide23Demo.java
+  #70 = Utf8               InnerClasses
+  #71 = Utf8               Lookup
+  #72 = Utf8               ClassOption
+{
+  public Slide23Demo();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 4: 0
+
+  public static void main(java.lang.String[]) throws java.lang.Throwable;
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=4, locals=4, args_size=1
+         0: ldc           #7                  // String StudentClass.class
+         2: iconst_0
+         3: anewarray     #9                  // class java/lang/String
+         6: invokestatic  #11                 // InterfaceMethod java/nio/file/Path.of:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+         9: invokestatic  #17                 // Method java/nio/file/Files.readAllBytes:(Ljava/nio/file/Path;)[B
+        12: astore_1
+        13: invokestatic  #23                 // Method java/lang/invoke/MethodHandles.lookup:()Ljava/lang/invoke/MethodHandles$Lookup;
+        16: astore_2
+        17: aload_2
+        18: aload_1
+        19: iconst_1
+        20: iconst_0
+        21: anewarray     #29                 // class java/lang/invoke/MethodHandles$Lookup$ClassOption
+        24: invokevirtual #31                 // Method java/lang/invoke/MethodHandles$Lookup.defineHiddenClass:([BZ[Ljava/lang/invoke/MethodHandles$Lookup$ClassOption;)Ljava/lang/invoke/MethodHandles$Lookup;
+        27: astore_3
+        28: getstatic     #37                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        31: aload_3
+        32: invokevirtual #43                 // Method java/lang/invoke/MethodHandles$Lookup.lookupClass:()Ljava/lang/Class;
+        35: invokevirtual #47                 // Method java/lang/Class.isHidden:()Z
+        38: invokevirtual #53                 // Method java/io/PrintStream.println:(Z)V
+        41: return
+      LineNumberTable:
+        line 7: 0
+        line 8: 13
+        line 9: 17
+        line 10: 28
+        line 12: 41
+    Exceptions:
+      throws java.lang.Throwable
+}
+SourceFile: "Slide23Demo.java"
+InnerClasses:
+  public static final #71= #32 of #24;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles
+  public static final #72= #29 of #32;    // ClassOption=class java/lang/invoke/MethodHandles$Lookup$ClassOption of class java/lang/invoke/MethodHandles$Lookup
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/23_hidden_class/StudentClass.class
+  Last modified 30 лист. 2026 р.; size 198 bytes
+  SHA-256 checksum 74d2de3e1ef1813c61f3e216ca797353f6033f2d50e71c1f9987eebe2dc70141
+  Compiled from "StudentClass.java"
+public class StudentClass
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #7                          // StudentClass
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 1, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Class              #8             // StudentClass
+   #8 = Utf8               StudentClass
+   #9 = Utf8               Code
+  #10 = Utf8               LineNumberTable
+  #11 = Utf8               SourceFile
+  #12 = Utf8               StudentClass.java
+{
+  public StudentClass();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 2: 0
+}
+SourceFile: "StudentClass.java"

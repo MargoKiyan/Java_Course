@@ -1,0 +1,129 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/28_loom_start/Slide28Demo.class
+  Last modified 30 лист. 2026 р.; size 1177 bytes
+  SHA-256 checksum 8f59aa3150965ea8367215848192dbc3acfc405a8cc6d89ae3740ef13b1d11e6
+  Compiled from "Slide28Demo.java"
+public class Slide28Demo
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #34                         // Slide28Demo
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 3, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = InvokeDynamic      #0:#8          // #0:run:()Ljava/lang/Runnable;
+   #8 = NameAndType        #9:#10         // run:()Ljava/lang/Runnable;
+   #9 = Utf8               run
+  #10 = Utf8               ()Ljava/lang/Runnable;
+  #11 = Methodref          #12.#13        // java/lang/Thread.startVirtualThread:(Ljava/lang/Runnable;)Ljava/lang/Thread;
+  #12 = Class              #14            // java/lang/Thread
+  #13 = NameAndType        #15:#16        // startVirtualThread:(Ljava/lang/Runnable;)Ljava/lang/Thread;
+  #14 = Utf8               java/lang/Thread
+  #15 = Utf8               startVirtualThread
+  #16 = Utf8               (Ljava/lang/Runnable;)Ljava/lang/Thread;
+  #17 = Methodref          #12.#18        // java/lang/Thread.join:()V
+  #18 = NameAndType        #19:#6         // join:()V
+  #19 = Utf8               join
+  #20 = Fieldref           #21.#22        // java/lang/System.out:Ljava/io/PrintStream;
+  #21 = Class              #23            // java/lang/System
+  #22 = NameAndType        #24:#25        // out:Ljava/io/PrintStream;
+  #23 = Utf8               java/lang/System
+  #24 = Utf8               out
+  #25 = Utf8               Ljava/io/PrintStream;
+  #26 = String             #27            // Віртуальний потік
+  #27 = Utf8               Віртуальний потік
+  #28 = Methodref          #29.#30        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #29 = Class              #31            // java/io/PrintStream
+  #30 = NameAndType        #32:#33        // println:(Ljava/lang/String;)V
+  #31 = Utf8               java/io/PrintStream
+  #32 = Utf8               println
+  #33 = Utf8               (Ljava/lang/String;)V
+  #34 = Class              #35            // Slide28Demo
+  #35 = Utf8               Slide28Demo
+  #36 = Utf8               Code
+  #37 = Utf8               LineNumberTable
+  #38 = Utf8               main
+  #39 = Utf8               ([Ljava/lang/String;)V
+  #40 = Utf8               Exceptions
+  #41 = Class              #42            // java/lang/Throwable
+  #42 = Utf8               java/lang/Throwable
+  #43 = Utf8               lambda$main$0
+  #44 = Utf8               SourceFile
+  #45 = Utf8               Slide28Demo.java
+  #46 = Utf8               BootstrapMethods
+  #47 = MethodType         #6             //  ()V
+  #48 = MethodHandle       6:#49          // REF_invokeStatic Slide28Demo.lambda$main$0:()V
+  #49 = Methodref          #34.#50        // Slide28Demo.lambda$main$0:()V
+  #50 = NameAndType        #43:#6         // lambda$main$0:()V
+  #51 = MethodHandle       6:#52          // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #52 = Methodref          #53.#54        // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #53 = Class              #55            // java/lang/invoke/LambdaMetafactory
+  #54 = NameAndType        #56:#57        // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #55 = Utf8               java/lang/invoke/LambdaMetafactory
+  #56 = Utf8               metafactory
+  #57 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #58 = Utf8               InnerClasses
+  #59 = Class              #60            // java/lang/invoke/MethodHandles$Lookup
+  #60 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #61 = Class              #62            // java/lang/invoke/MethodHandles
+  #62 = Utf8               java/lang/invoke/MethodHandles
+  #63 = Utf8               Lookup
+{
+  public Slide28Demo();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 3: 0
+
+  public static void main(java.lang.String[]) throws java.lang.Throwable;
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=3, args_size=1
+         0: invokedynamic #7,  0              // InvokeDynamic #0:run:()Ljava/lang/Runnable;
+         5: astore_1
+         6: aload_1
+         7: invokestatic  #11                 // Method java/lang/Thread.startVirtualThread:(Ljava/lang/Runnable;)Ljava/lang/Thread;
+        10: astore_2
+        11: aload_2
+        12: invokevirtual #17                 // Method java/lang/Thread.join:()V
+        15: return
+      LineNumberTable:
+        line 6: 0
+        line 7: 6
+        line 8: 11
+        line 10: 15
+    Exceptions:
+      throws java.lang.Throwable
+
+  private static void lambda$main$0();
+    descriptor: ()V
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=2, locals=0, args_size=0
+         0: getstatic     #20                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #26                 // String Віртуальний потік
+         5: invokevirtual #28                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: return
+      LineNumberTable:
+        line 6: 0
+}
+SourceFile: "Slide28Demo.java"
+BootstrapMethods:
+  0: #51 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #47 ()V
+      #48 REF_invokeStatic Slide28Demo.lambda$main$0:()V
+      #47 ()V
+InnerClasses:
+  public static final #63= #59 of #61;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

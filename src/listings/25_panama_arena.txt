@@ -1,0 +1,4 @@
+try (var arena = Arena.ofConfined()) {
+    MemorySegment segment = arena.allocate(100);
+    long address = segment.address();
+}

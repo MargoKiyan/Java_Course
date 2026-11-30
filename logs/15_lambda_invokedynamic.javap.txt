@@ -1,0 +1,144 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/15_lambda_invokedynamic/LambdaExample.class
+  Last modified 30 лист. 2026 р.; size 1213 bytes
+  SHA-256 checksum d71ebbf62193016f5a50462e8c2b2416911496d22eaab4222ebd4057ab18bc4e
+  Compiled from "LambdaExample.java"
+public class LambdaExample
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #28                         // LambdaExample
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 3, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = InvokeDynamic      #0:#8          // #0:run:()Ljava/lang/Runnable;
+   #8 = NameAndType        #9:#10         // run:()Ljava/lang/Runnable;
+   #9 = Utf8               run
+  #10 = Utf8               ()Ljava/lang/Runnable;
+  #11 = Class              #12            // java/lang/Thread
+  #12 = Utf8               java/lang/Thread
+  #13 = Methodref          #11.#14        // java/lang/Thread."<init>":(Ljava/lang/Runnable;)V
+  #14 = NameAndType        #5:#15         // "<init>":(Ljava/lang/Runnable;)V
+  #15 = Utf8               (Ljava/lang/Runnable;)V
+  #16 = Methodref          #11.#17        // java/lang/Thread.start:()V
+  #17 = NameAndType        #18:#6         // start:()V
+  #18 = Utf8               start
+  #19 = Methodref          #11.#20        // java/lang/Thread.join:()V
+  #20 = NameAndType        #21:#6         // join:()V
+  #21 = Utf8               join
+  #22 = Fieldref           #23.#24        // java/lang/System.out:Ljava/io/PrintStream;
+  #23 = Class              #25            // java/lang/System
+  #24 = NameAndType        #26:#27        // out:Ljava/io/PrintStream;
+  #25 = Utf8               java/lang/System
+  #26 = Utf8               out
+  #27 = Utf8               Ljava/io/PrintStream;
+  #28 = Class              #29            // LambdaExample
+  #29 = Utf8               LambdaExample
+  #30 = String             #31            // Hello World!
+  #31 = Utf8               Hello World!
+  #32 = Methodref          #33.#34        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #33 = Class              #35            // java/io/PrintStream
+  #34 = NameAndType        #36:#37        // println:(Ljava/lang/String;)V
+  #35 = Utf8               java/io/PrintStream
+  #36 = Utf8               println
+  #37 = Utf8               (Ljava/lang/String;)V
+  #38 = Utf8               HELLO
+  #39 = Utf8               Ljava/lang/String;
+  #40 = Utf8               ConstantValue
+  #41 = Utf8               Code
+  #42 = Utf8               LineNumberTable
+  #43 = Utf8               main
+  #44 = Utf8               ([Ljava/lang/String;)V
+  #45 = Utf8               Exceptions
+  #46 = Class              #47            // java/lang/Exception
+  #47 = Utf8               java/lang/Exception
+  #48 = Utf8               lambda$main$0
+  #49 = Utf8               SourceFile
+  #50 = Utf8               LambdaExample.java
+  #51 = Utf8               BootstrapMethods
+  #52 = MethodType         #6             //  ()V
+  #53 = MethodHandle       6:#54          // REF_invokeStatic LambdaExample.lambda$main$0:()V
+  #54 = Methodref          #28.#55        // LambdaExample.lambda$main$0:()V
+  #55 = NameAndType        #48:#6         // lambda$main$0:()V
+  #56 = MethodHandle       6:#57          // REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #57 = Methodref          #58.#59        // java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #58 = Class              #60            // java/lang/invoke/LambdaMetafactory
+  #59 = NameAndType        #61:#62        // metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #60 = Utf8               java/lang/invoke/LambdaMetafactory
+  #61 = Utf8               metafactory
+  #62 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+  #63 = Utf8               InnerClasses
+  #64 = Class              #65            // java/lang/invoke/MethodHandles$Lookup
+  #65 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #66 = Class              #67            // java/lang/invoke/MethodHandles
+  #67 = Utf8               java/lang/invoke/MethodHandles
+  #68 = Utf8               Lookup
+{
+  private static final java.lang.String HELLO;
+    descriptor: Ljava/lang/String;
+    flags: (0x001a) ACC_PRIVATE, ACC_STATIC, ACC_FINAL
+    ConstantValue: String Hello World!
+
+  public LambdaExample();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 1: 0
+
+  public static void main(java.lang.String[]) throws java.lang.Exception;
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=3, args_size=1
+         0: invokedynamic #7,  0              // InvokeDynamic #0:run:()Ljava/lang/Runnable;
+         5: astore_1
+         6: new           #11                 // class java/lang/Thread
+         9: dup
+        10: aload_1
+        11: invokespecial #13                 // Method java/lang/Thread."<init>":(Ljava/lang/Runnable;)V
+        14: astore_2
+        15: aload_2
+        16: invokevirtual #16                 // Method java/lang/Thread.start:()V
+        19: aload_2
+        20: invokevirtual #19                 // Method java/lang/Thread.join:()V
+        23: return
+      LineNumberTable:
+        line 5: 0
+        line 6: 6
+        line 7: 15
+        line 8: 19
+        line 9: 23
+    Exceptions:
+      throws java.lang.Exception
+
+  private static void lambda$main$0();
+    descriptor: ()V
+    flags: (0x100a) ACC_PRIVATE, ACC_STATIC, ACC_SYNTHETIC
+    Code:
+      stack=2, locals=0, args_size=0
+         0: getstatic     #22                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #30                 // String Hello World!
+         5: invokevirtual #32                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+         8: return
+      LineNumberTable:
+        line 5: 0
+}
+SourceFile: "LambdaExample.java"
+BootstrapMethods:
+  0: #56 REF_invokeStatic java/lang/invoke/LambdaMetafactory.metafactory:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodType;Ljava/lang/invoke/MethodHandle;Ljava/lang/invoke/MethodType;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #52 ()V
+      #53 REF_invokeStatic LambdaExample.lambda$main$0:()V
+      #52 ()V
+InnerClasses:
+  public static final #68= #64 of #66;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

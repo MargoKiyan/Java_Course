@@ -1,0 +1,10 @@
+[
+  {
+    "command": "javac -encoding UTF-8 -d /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/26_png_reader /Users/margokyian/IdeaProjects/kyian_lec13/src/java/26_png_reader/PngReader.java",
+    "cwd": "/Users/margokyian/IdeaProjects/kyian_lec13",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "/Users/margokyian/IdeaProjects/kyian_lec13/src/java/26_png_reader/PngReader.java:1: error: package org.libspng does not exist\nimport org.libspng.spng_ihdr;\n                  ^\n/Users/margokyian/IdeaProjects/kyian_lec13/src/java/26_png_reader/PngReader.java:7: error: cannot find symbol\n            MemorySegment header = spng_ihdr.allocate(arena);\n                                   ^\n  symbol:   variable spng_ihdr\n  location: class PngReader\n2 errors\n",
+    "seconds": 0.198869
+  }
+]

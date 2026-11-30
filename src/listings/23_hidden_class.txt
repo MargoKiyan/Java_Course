@@ -1,0 +1,4 @@
+var classData = Files.readAllBytes(Path.of("StudentClass.class"));
+var lookup = MethodHandles.lookup();
+var hiddenLookup = lookup.defineHiddenClass(classData, true);
+System.out.println(hiddenLookup.lookupClass().isHidden());

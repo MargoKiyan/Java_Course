@@ -1,0 +1,5 @@
+var student = switch (status) {
+    case "enrolled" -> "Студент записаний";
+    case "graduated" -> "Студент випустився";
+    default -> "Невідомий статус студента";
+};

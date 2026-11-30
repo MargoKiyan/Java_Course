@@ -1,0 +1,3 @@
+Runnable task = () -> System.out.println("Віртуальний потік");
+Thread thread = Thread.startVirtualThread(task);
+thread.join();

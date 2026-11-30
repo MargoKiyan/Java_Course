@@ -1,0 +1,10 @@
+[
+  {
+    "command": "bash /Users/margokyian/IdeaProjects/kyian_lec13/src/listings/26_jextract.sh",
+    "cwd": "/Users/margokyian/IdeaProjects/kyian_lec13",
+    "exit_code": 127,
+    "stdout": "",
+    "stderr": "/Users/margokyian/IdeaProjects/kyian_lec13/src/listings/26_jextract.sh: line 1: jextract: command not found\n",
+    "seconds": 0.00432
+  }
+]

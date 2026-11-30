@@ -1,0 +1,5 @@
+try (var arena = Arena.ofConfined()) {
+    SegmentAllocator allocator = arena;
+    MemorySegment segment = allocator.allocate(1024);
+    segment.fill((byte) 0);
+}

@@ -1,0 +1,273 @@
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/18_nestmates/Outer.class
+  Last modified 30 лист. 2026 р.; size 299 bytes
+  SHA-256 checksum 57c1764918ec97ee2c0f7aeed5fd2a5d6becabd2934d7720ef739919bae772e3
+  Compiled from "Outer.java"
+public class Outer
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // Outer
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 1, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Fieldref           #8.#9          // Outer.i:I
+   #8 = Class              #10            // Outer
+   #9 = NameAndType        #11:#12        // i:I
+  #10 = Utf8               Outer
+  #11 = Utf8               i
+  #12 = Utf8               I
+  #13 = Utf8               Code
+  #14 = Utf8               LineNumberTable
+  #15 = Utf8               SourceFile
+  #16 = Utf8               Outer.java
+  #17 = Utf8               NestMembers
+  #18 = Class              #19            // Outer$Inner
+  #19 = Utf8               Outer$Inner
+  #20 = Utf8               InnerClasses
+  #21 = Utf8               Inner
+{
+  private int i;
+    descriptor: I
+    flags: (0x0002) ACC_PRIVATE
+
+  public Outer();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iconst_0
+         6: putfield      #7                  // Field i:I
+         9: return
+      LineNumberTable:
+        line 1: 0
+        line 2: 4
+}
+SourceFile: "Outer.java"
+NestMembers:
+  Outer$Inner
+InnerClasses:
+  public #21= #18 of #8;                  // Inner=class Outer$Inner of class Outer
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/18_nestmates/Outer$Inner.class
+  Last modified 30 лист. 2026 р.; size 517 bytes
+  SHA-256 checksum 88b786c5985f07e3b5f6daa952e824c4546ddb9a4406f939f48ed098ff4622e0
+  Compiled from "Outer.java"
+public class Outer$Inner
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // Outer$Inner
+  super_class: #14                        // java/lang/Object
+  interfaces: 0, fields: 1, methods: 2, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+   #2 = Class              #4             // java/util/Objects
+   #3 = NameAndType        #5:#6          // requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+   #4 = Utf8               java/util/Objects
+   #5 = Utf8               requireNonNull
+   #6 = Utf8               (Ljava/lang/Object;)Ljava/lang/Object;
+   #7 = Fieldref           #8.#9          // Outer$Inner.this$0:LOuter;
+   #8 = Class              #10            // Outer$Inner
+   #9 = NameAndType        #11:#12        // this$0:LOuter;
+  #10 = Utf8               Outer$Inner
+  #11 = Utf8               this$0
+  #12 = Utf8               LOuter;
+  #13 = Methodref          #14.#15        // java/lang/Object."<init>":()V
+  #14 = Class              #16            // java/lang/Object
+  #15 = NameAndType        #17:#18        // "<init>":()V
+  #16 = Utf8               java/lang/Object
+  #17 = Utf8               <init>
+  #18 = Utf8               ()V
+  #19 = Fieldref           #20.#21        // Outer.i:I
+  #20 = Class              #22            // Outer
+  #21 = NameAndType        #23:#24        // i:I
+  #22 = Utf8               Outer
+  #23 = Utf8               i
+  #24 = Utf8               I
+  #25 = Utf8               (LOuter;)V
+  #26 = Utf8               Code
+  #27 = Utf8               LineNumberTable
+  #28 = Utf8               MethodParameters
+  #29 = Utf8               getI
+  #30 = Utf8               ()I
+  #31 = Utf8               SourceFile
+  #32 = Utf8               Outer.java
+  #33 = Utf8               NestHost
+  #34 = Utf8               InnerClasses
+  #35 = Utf8               Inner
+{
+  final Outer this$0;
+    descriptor: LOuter;
+    flags: (0x1010) ACC_FINAL, ACC_SYNTHETIC
+
+  public Outer$Inner(Outer);
+    descriptor: (LOuter;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=3, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: dup
+         3: invokestatic  #1                  // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+         6: pop
+         7: putfield      #7                  // Field this$0:LOuter;
+        10: aload_0
+        11: invokespecial #13                 // Method java/lang/Object."<init>":()V
+        14: return
+      LineNumberTable:
+        line 4: 0
+    MethodParameters:
+      Name                           Flags
+      <no name>                      final mandated
+
+  public int getI();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field this$0:LOuter;
+         4: getfield      #19                 // Field Outer.i:I
+         7: ireturn
+      LineNumberTable:
+        line 6: 0
+}
+SourceFile: "Outer.java"
+NestHost: class Outer
+InnerClasses:
+  public #35= #8 of #20;                  // Inner=class Outer$Inner of class Outer
+Classfile /var/folders/67/nc9kz0y12vb0180z52y96t7c0000gn/T/lecture13-build-y3abytqn/18_nestmates/Slide18Demo.class
+  Last modified 30 лист. 2026 р.; size 1116 bytes
+  SHA-256 checksum f2bcf0f4e54c8fa4c7b5ad1f373873cf242fd91c02ec058071ef57b431a2a1fc
+  Compiled from "Slide18Demo.java"
+public class Slide18Demo
+  minor version: 0
+  major version: 70
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #41                         // Slide18Demo
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 0, methods: 2, attributes: 3
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Class              #8             // Outer
+   #8 = Utf8               Outer
+   #9 = Methodref          #7.#3          // Outer."<init>":()V
+  #10 = Fieldref           #11.#12        // java/lang/System.out:Ljava/io/PrintStream;
+  #11 = Class              #13            // java/lang/System
+  #12 = NameAndType        #14:#15        // out:Ljava/io/PrintStream;
+  #13 = Utf8               java/lang/System
+  #14 = Utf8               out
+  #15 = Utf8               Ljava/io/PrintStream;
+  #16 = Class              #17            // Outer$Inner
+  #17 = Utf8               Outer$Inner
+  #18 = Methodref          #19.#20        // java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+  #19 = Class              #21            // java/util/Objects
+  #20 = NameAndType        #22:#23        // requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+  #21 = Utf8               java/util/Objects
+  #22 = Utf8               requireNonNull
+  #23 = Utf8               (Ljava/lang/Object;)Ljava/lang/Object;
+  #24 = Methodref          #16.#25        // Outer$Inner."<init>":(LOuter;)V
+  #25 = NameAndType        #5:#26         // "<init>":(LOuter;)V
+  #26 = Utf8               (LOuter;)V
+  #27 = Methodref          #16.#28        // Outer$Inner.getI:()I
+  #28 = NameAndType        #29:#30        // getI:()I
+  #29 = Utf8               getI
+  #30 = Utf8               ()I
+  #31 = InvokeDynamic      #0:#32         // #0:makeConcatWithConstants:(I)Ljava/lang/String;
+  #32 = NameAndType        #33:#34        // makeConcatWithConstants:(I)Ljava/lang/String;
+  #33 = Utf8               makeConcatWithConstants
+  #34 = Utf8               (I)Ljava/lang/String;
+  #35 = Methodref          #36.#37        // java/io/PrintStream.println:(Ljava/lang/String;)V
+  #36 = Class              #38            // java/io/PrintStream
+  #37 = NameAndType        #39:#40        // println:(Ljava/lang/String;)V
+  #38 = Utf8               java/io/PrintStream
+  #39 = Utf8               println
+  #40 = Utf8               (Ljava/lang/String;)V
+  #41 = Class              #42            // Slide18Demo
+  #42 = Utf8               Slide18Demo
+  #43 = Utf8               Code
+  #44 = Utf8               LineNumberTable
+  #45 = Utf8               main
+  #46 = Utf8               ([Ljava/lang/String;)V
+  #47 = Utf8               Exceptions
+  #48 = Class              #49            // java/lang/Throwable
+  #49 = Utf8               java/lang/Throwable
+  #50 = Utf8               SourceFile
+  #51 = Utf8               Slide18Demo.java
+  #52 = Utf8               BootstrapMethods
+  #53 = String             #54            // Inner.getI=\u0001
+  #54 = Utf8               Inner.getI=\u0001
+  #55 = MethodHandle       6:#56          // REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #56 = Methodref          #57.#58        // java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #57 = Class              #59            // java/lang/invoke/StringConcatFactory
+  #58 = NameAndType        #33:#60        // makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #59 = Utf8               java/lang/invoke/StringConcatFactory
+  #60 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+  #61 = Utf8               InnerClasses
+  #62 = Utf8               Inner
+  #63 = Class              #64            // java/lang/invoke/MethodHandles$Lookup
+  #64 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #65 = Class              #66            // java/lang/invoke/MethodHandles
+  #66 = Utf8               java/lang/invoke/MethodHandles
+  #67 = Utf8               Lookup
+{
+  public Slide18Demo();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: return
+      LineNumberTable:
+        line 3: 0
+
+  public static void main(java.lang.String[]) throws java.lang.Throwable;
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=5, locals=2, args_size=1
+         0: new           #7                  // class Outer
+         3: dup
+         4: invokespecial #9                  // Method Outer."<init>":()V
+         7: astore_1
+         8: getstatic     #10                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        11: new           #16                 // class Outer$Inner
+        14: dup
+        15: aload_1
+        16: dup
+        17: invokestatic  #18                 // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+        20: pop
+        21: invokespecial #24                 // Method Outer$Inner."<init>":(LOuter;)V
+        24: invokevirtual #27                 // Method Outer$Inner.getI:()I
+        27: invokedynamic #31,  0             // InvokeDynamic #0:makeConcatWithConstants:(I)Ljava/lang/String;
+        32: invokevirtual #35                 // Method java/io/PrintStream.println:(Ljava/lang/String;)V
+        35: return
+      LineNumberTable:
+        line 6: 0
+        line 7: 8
+        line 8: 35
+    Exceptions:
+      throws java.lang.Throwable
+}
+SourceFile: "Slide18Demo.java"
+BootstrapMethods:
+  0: #55 REF_invokeStatic java/lang/invoke/StringConcatFactory.makeConcatWithConstants:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;
+    Method arguments:
+      #53 Inner.getI=\u0001
+InnerClasses:
+  public #62= #16 of #7;                  // Inner=class Outer$Inner of class Outer
+  public static final #67= #63 of #65;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

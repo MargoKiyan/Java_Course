@@ -1,0 +1,20 @@
+import java.lang.invoke.*;
+
+public class InvokeDynamicDemo {
+    public static void main(String[] args) throws Throwable {
+        CallSite callSite = Bootstrap.bootstrap(MethodHandles.lookup());
+        MethodHandle handle = callSite.dynamicInvoker();
+        handle.invokeExact("Hello, invokedynamic!");
+    }
+}
+
+class Bootstrap {
+    public static CallSite bootstrap(MethodHandles.Lookup lookup) throws Throwable {
+        MethodHandle target = lookup.findStatic(Bootstrap.class, "printMessage", MethodType.methodType(void.class, String.class));
+        return new ConstantCallSite(target);
+    }
+
+    public static void printMessage(String message) {
+        System.out.println(message);
+    }
+}

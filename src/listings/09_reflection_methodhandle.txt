@@ -1,0 +1,22 @@
+import java.lang.reflect.Method;
+
+class Seminar {
+    public void greet() {
+        System.out.println("Welcome to the seminar!");
+    }
+}
+
+public class ReflectionOptimizedDemo {
+    public static void main(String[] args) {
+        try {
+            Seminar seminar = new Seminar();
+            Method method = Seminar.class.getMethod("greet");
+            
+            for (int i = 0; i < 100; i++) {
+                method.invoke(seminar); // Виклик через рефлексію
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+}

@@ -1,0 +1,26 @@
+class UniversityMember {
+    void introduce() {
+        System.out.println("I am a university member.");
+    }
+}
+
+class Professor extends UniversityMember {
+    @Override
+    void introduce() {
+        System.out.println("I am a professor.");
+    }
+}
+
+class Student extends UniversityMember {
+    @Override
+    void introduce() {
+        System.out.println("I am a student.");
+    }
+}
+
+public class University {
+    public static void main(String[] args) {
+        UniversityMember member = new Professor();
+        member.introduce();
+    }
+}

@@ -1,0 +1,9 @@
+public class StringConcatExample {
+    public static void main(String[] args) {
+        String str = "foo";
+        if (args.length > 0) {
+            str = args[0];
+        }
+        System.out.println("Resulting string: " + str);
+    }
+}

@@ -1,0 +1,19 @@
+import java.lang.reflect.Method;
+
+class University {
+    private void announce() {
+        System.out.println("Welcome to the University!");
+    }
+}
+public class ReflectionDemo {
+    public static void main(String[] args)
+            throws ReflectiveOperationException {
+        University uni = new University();
+        Method method = University.class
+            .getDeclaredMethod("announce");
+        if (!method.trySetAccessible()) {
+            throw new IllegalAccessException("Access denied");
+        }
+        method.invoke(uni);
+    }
+}

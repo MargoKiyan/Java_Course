@@ -1,0 +1,392 @@
+[
+  {
+    "slide": 3,
+    "listing": "src/listings/03_virtual_methods.txt",
+    "title": "virtual_methods",
+    "sources": [
+      "src/java/03_virtual_methods/UniversityEvent.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "UniversityEvent",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 4,
+    "listing": "src/listings/04_vtable_klass.txt",
+    "title": "vtable_klass",
+    "sources": [
+      "src/java/04_vtable_klass/University.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "University",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 5,
+    "listing": "src/listings/05_interface_methods.txt",
+    "title": "interface_methods",
+    "sources": [
+      "src/java/05_interface_methods/UniversityConference.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "UniversityConference",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 6,
+    "listing": "src/listings/06_invokespecial.txt",
+    "title": "invokespecial",
+    "sources": [
+      "src/java/06_invokespecial/UniversityApp.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "UniversityApp",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 7,
+    "listing": "src/listings/07_final_methods.txt",
+    "title": "final_methods",
+    "sources": [
+      "src/java/07_final_methods/UniversityApp.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "UniversityApp",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 8,
+    "listing": "src/listings/08_reflection.txt",
+    "title": "reflection",
+    "sources": [
+      "src/java/08_reflection/ReflectionDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "ReflectionDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 9,
+    "listing": "src/listings/09_reflection_methodhandle.txt",
+    "title": "reflection_methodhandle",
+    "sources": [
+      "src/java/09_reflection_methodhandle/ReflectionOptimizedDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "ReflectionOptimizedDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 10,
+    "listing": "src/listings/10_method_handle.txt",
+    "title": "method_handle",
+    "sources": [
+      "src/java/10_method_handle/MethodHandleDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "MethodHandleDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 11,
+    "listing": "src/listings/11_method_type.txt",
+    "title": "method_type",
+    "sources": [
+      "src/java/11_method_type/MethodTypeDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "MethodTypeDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 12,
+    "listing": "src/listings/12_descriptor.txt",
+    "title": "descriptor",
+    "sources": [
+      "src/java/12_descriptor/DescriptorDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "DescriptorDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 13,
+    "listing": "src/listings/13_private_access.txt",
+    "title": "private_access",
+    "sources": [
+      "src/java/13_private_access/PrivateAccessDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "PrivateAccessDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 14,
+    "listing": "src/listings/14_invokedynamic_callsite.txt",
+    "title": "invokedynamic_callsite",
+    "sources": [
+      "src/java/14_invokedynamic_callsite/InvokeDynamicDemo.java"
+    ],
+    "kind": "runnable",
+    "note": "ConstantCallSite і dynamicInvoker не створюють інструкцію invokedynamic в цьому класі; перевірено javap.",
+    "main": "InvokeDynamicDemo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 15,
+    "listing": "src/listings/15_lambda_invokedynamic.txt",
+    "title": "lambda_invokedynamic",
+    "sources": [
+      "src/java/15_lambda_invokedynamic/LambdaExample.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "LambdaExample",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 16,
+    "listing": "src/listings/16_string_concat.txt",
+    "title": "string_concat",
+    "sources": [
+      "src/java/16_string_concat/StringConcatExample.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "StringConcatExample",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 17,
+    "listing": "src/listings/17_compact_strings.txt",
+    "title": "compact_strings",
+    "sources": [
+      "src/java/17_compact_strings/CompactStringExample.java"
+    ],
+    "kind": "runnable",
+    "note": "Виведення рядків саме по собі не доводить внутрішній coder/Compact Strings.",
+    "main": "CompactStringExample",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 18,
+    "listing": "src/listings/18_nestmates.txt",
+    "title": "nestmates",
+    "sources": [
+      "src/java/18_nestmates/Outer.java",
+      "src/java/18_nestmates/Slide18Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide18Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 19,
+    "listing": "src/listings/19_atomic_integer.txt",
+    "title": "atomic_integer",
+    "sources": [
+      "src/java/19_atomic_integer/AtomicAccount.java",
+      "src/java/19_atomic_integer/Slide19Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Оригінальний AtomicAccount вилучено безпосередньо з PPTX. Попередній MD помилково містив тільки номер слайда.",
+    "main": "Slide19Demo",
+    "pptx_shape_index": 2
+  },
+  {
+    "slide": 20,
+    "listing": "src/listings/20_cas.txt",
+    "title": "cas",
+    "sources": [
+      "src/java/20_cas/AccountWithCas.java",
+      "src/java/20_cas/Slide20Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Оригінал має withdraw/getBalance; deposit не додано.",
+    "main": "Slide20Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 21,
+    "listing": "src/listings/21_varhandle_cas.txt",
+    "title": "varhandle_cas",
+    "sources": [
+      "src/java/21_varhandle_cas/VarHandleExample.java",
+      "src/java/21_varhandle_cas/Slide21Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Драйвер читає приватний balance через privateLookupIn/VarHandle, оскільки оригінал не має getter.",
+    "main": "Slide21Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 22,
+    "listing": "src/listings/22_varhandle_atomic.txt",
+    "title": "varhandle_atomic",
+    "sources": [
+      "src/java/22_varhandle_atomic/StudentAccount.java",
+      "src/java/22_varhandle_atomic/Slide22Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide22Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 23,
+    "listing": "src/listings/23_hidden_class.txt",
+    "title": "hidden_class",
+    "sources": [
+      "src/java/23_hidden_class/StudentClass.java",
+      "src/java/23_hidden_class/Slide23Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Окремий StudentClass — тестова залежність. Запуск у каталозі скомпільованих класів, де доступний StudentClass.class.",
+    "main": "Slide23Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 24,
+    "listing": "src/listings/24_amber_switch.txt",
+    "title": "amber_switch",
+    "sources": [
+      "src/java/24_amber_switch/Slide24Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide24Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 25,
+    "listing": "src/listings/25_panama_arena.txt",
+    "title": "panama_arena",
+    "sources": [
+      "src/java/25_panama_arena/Slide25Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Обгортка додає імпорт java.lang.foreign і вивід усередині scope Arena; стандартний API JDK 22+.",
+    "main": "Slide25Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 26,
+    "listing": "src/listings/26_jextract.sh",
+    "title": "jextract",
+    "sources": [],
+    "kind": "fragment",
+    "note": "jextract відсутній у PATH; spng.h і libspng не знайдені у стандартних локальних каталогах; org.libspng не згенеровано.",
+    "status": "blocked: missing external dependency",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 26,
+    "listing": "src/listings/26_png_reader.txt",
+    "title": "png_reader",
+    "sources": [
+      "src/java/26_png_reader/PngReader.java"
+    ],
+    "kind": "runnable",
+    "note": "jextract відсутній у PATH; spng.h і libspng не знайдені у стандартних локальних каталогах; org.libspng не згенеровано.",
+    "main": "PngReader",
+    "status": "blocked: missing external dependency",
+    "pptx_shape_index": 6
+  },
+  {
+    "slide": 27,
+    "listing": "src/listings/27_panama_allocator.txt",
+    "title": "panama_allocator",
+    "sources": [
+      "src/java/27_panama_allocator/Slide27Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "Обгортка додає імпорт java.lang.foreign і вивід усередині scope Arena; стандартний API JDK 22+.",
+    "main": "Slide27Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 28,
+    "listing": "src/listings/28_loom_start.txt",
+    "title": "loom_start",
+    "sources": [
+      "src/java/28_loom_start/Slide28Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide28Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 29,
+    "listing": "src/listings/29_virtual_tasks.txt",
+    "title": "virtual_tasks",
+    "sources": [
+      "src/java/29_virtual_tasks/VirtualTasks.java"
+    ],
+    "kind": "runnable",
+    "note": "",
+    "main": "VirtualTasks",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 30,
+    "listing": "src/listings/30_loom_builder.txt",
+    "title": "loom_builder",
+    "sources": [
+      "src/java/30_loom_builder/Slide30Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide30Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 31,
+    "listing": "src/listings/31_thread_factory.txt",
+    "title": "thread_factory",
+    "sources": [
+      "src/java/31_thread_factory/Slide31Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide31Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 32,
+    "listing": "src/listings/32_valhalla_record.txt",
+    "title": "valhalla_record",
+    "sources": [
+      "src/java/32_valhalla_record/Point3D.java",
+      "src/java/32_valhalla_record/Slide32Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "record — звичайний reference type з equals за компонентами, не preview value class Valhalla.",
+    "main": "Slide32Demo",
+    "pptx_shape_index": 3
+  },
+  {
+    "slide": 33,
+    "listing": "src/listings/33_identity_comparison.txt",
+    "title": "identity_comparison",
+    "sources": [
+      "src/java/33_identity_comparison/Slide33Demo.java"
+    ],
+    "kind": "fragment",
+    "note": "",
+    "main": "Slide33Demo",
+    "pptx_shape_index": 3
+  }
+]

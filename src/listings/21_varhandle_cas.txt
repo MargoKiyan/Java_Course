@@ -1,0 +1,19 @@
+import java.lang.invoke.MethodHandles;
+import java.lang.invoke.VarHandle;
+public class VarHandleExample {
+    private volatile int balance;
+    private static final VarHandle BALANCE_HANDLE;
+    static {
+        try {
+            BALANCE_HANDLE = MethodHandles.lookup().findVarHandle(VarHandleExample.class, "balance", int.class);
+        } catch (ReflectiveOperationException e) {
+            throw new Error(e);
+        }
+    }
+    public void deposit(int amount) {
+        int currentBalance;
+        do {
+            currentBalance = (int) BALANCE_HANDLE.getVolatile(this);
+        } while (!BALANCE_HANDLE.compareAndSet(this, currentBalance, currentBalance + amount));
+    }
+}
